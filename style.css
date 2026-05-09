@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 98dvh;
+    width: 98dvw;
+    gap: 5px;
+    transition: 350ms;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.0cm;
+}
+
+
+.body-dark{
+    background-color: black;
+    color: rgb(1, 1, 192);
+
+}
+
+.button-dark{
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 0.9cm;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    transition: 350ms;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 0.9cm;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
